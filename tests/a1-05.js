@@ -1,0 +1,148 @@
+registerTest({
+  "id": "a1-05", "level": "A1", "format": "A1",
+  "title": "Beim Arzt und in der Apotheke",
+  "summary": "Doctor's appointments, the pharmacy, being ill, plus shopping, getting around and small everyday requests",
+  "lesen": { "parts": [
+    { "blocks": [
+      { "texts": [ { "body": "Liebe Ronja,\n\nich bin krank und liege seit Montag im Bett. Ich habe Fieber und Halsschmerzen. Die Ärztin sagt, ich muss bis Freitag zu Hause bleiben. Unser Kinoabend am Mittwoch geht also leider nicht.\n\nKannst du bitte für mich in den Supermarkt gehen? Ich brauche Brot, Orangen und Tee. Mein Bruder ist gerade in Wien und kann nicht helfen.\n\nVielen Dank!\nJelena" } ],
+        "items": [
+          { "type": "rf", "q": "Jelena und Ronja gehen am Mittwoch ins Kino.", "answer": false, "why": "Jelena is ill and writes „Unser Kinoabend am Mittwoch geht also leider nicht“." },
+          { "type": "rf", "q": "Ronja soll Lebensmittel kaufen.", "answer": true, "why": "Jelena asks her to go „in den Supermarkt“ for „Brot, Orangen und Tee“." } ] },
+      { "texts": [ { "body": "Sehr geehrte Frau Okafor,\n\nSie haben am 14. März um 10.15 Uhr einen Termin in unserer Praxis. Leider ist Herr Dr. Brandl an diesem Tag nicht da. Sie können zur gleichen Zeit zu seiner Kollegin, Frau Dr. Seidel, kommen.\n\nIst das in Ordnung? Dann müssen Sie nichts tun. Möchten Sie lieber einen anderen Termin? Dann rufen Sie uns bitte an.\n\nMit freundlichen Grüßen\nPraxis am Lindenhof" } ],
+        "items": [
+          { "type": "rf", "q": "Herr Dr. Brandl arbeitet am 14. März nicht in der Praxis.", "answer": true, "why": "The letter says he is „an diesem Tag nicht da“." },
+          { "type": "rf", "q": "Frau Dr. Seidel hat erst am Nachmittag Zeit.", "answer": false, "why": "She is free „zur gleichen Zeit“, so at 10.15 in the morning." },
+          { "type": "rf", "q": "Frau Okafor möchte zu Frau Dr. Seidel gehen. Sie muss die Praxis anrufen.", "answer": false, "why": "If the change is fine, „müssen Sie nichts tun“; she only calls for a different appointment." } ] } ] },
+    { "blocks": [
+      { "texts": [
+          { "title": "Zahnarztpraxis Reimann", "body": "Montag bis Freitag 8–17 Uhr\nModerne Praxis im Zentrum, auch für Kinder.\nBitte machen Sie immer einen Termin!" },
+          { "title": "Zahnärzte am Stadtring", "body": "Wir helfen auch am Wochenende!\nSamstag und Sonntag 10–18 Uhr, ohne Termin." } ],
+        "items": [ { "type": "mc", "q": "Es ist Sonntag. Sie haben starke Zahnschmerzen und möchten heute zum Zahnarzt gehen. Wo finden Sie Hilfe?", "options": ["Zahnarztpraxis Reimann", "Zahnärzte am Stadtring"], "answer": 1, "why": "Only Stadtring is open „Samstag und Sonntag“; Reimann works Monday to Friday." } ] },
+      { "texts": [
+          { "title": "Rosen-Apotheke", "body": "Sie können nicht aus dem Haus gehen?\nRufen Sie an, wir bringen Ihre Medikamente zu Ihnen. Täglich bis 19 Uhr." },
+          { "title": "Apotheke am Tor", "body": "Medikamente im Internet bestellen und schon nach zwei Stunden bei uns im Geschäft abholen. Täglich bis 20 Uhr." } ],
+        "items": [ { "type": "mc", "q": "Sie sind krank und müssen im Bett bleiben. Sie wohnen allein und brauchen Tabletten. Welche Apotheke passt?", "options": ["Rosen-Apotheke", "Apotheke am Tor"], "answer": 0, "why": "Rosen-Apotheke delivers: „wir bringen Ihre Medikamente zu Ihnen“; at the other you must collect them." } ] },
+      { "texts": [
+          { "title": "Rücken-Fit", "body": "Gymnastik für einen gesunden Rücken\nDienstag und Donnerstag, 9.30–10.30 Uhr\n10 Stunden: 75 Euro" },
+          { "title": "Studio Balance", "body": "Übungen für Rücken und Beine\nMontag und Mittwoch, 19–20 Uhr\n10 Stunden: 90 Euro" } ],
+        "items": [ { "type": "mc", "q": "Sie arbeiten jeden Tag von 8 bis 17 Uhr. Nach der Arbeit möchten Sie etwas für Ihren Rücken tun. Wo geht das?", "options": ["Rücken-Fit", "Studio Balance"], "answer": 1, "why": "Studio Balance has classes „19–20 Uhr“; Rücken-Fit is in the morning during work." } ] },
+      { "texts": [
+          { "title": "Obst Lammert", "body": "Frisches Obst und Gemüse aus der Region.\nJeden Mittwoch und Samstag auf dem Marktplatz, 7–13 Uhr." },
+          { "title": "Saftbar Mango", "body": "Obstsalat, Suppen und frische Säfte.\nGleich hier essen und trinken oder mitnehmen. Täglich 9–18 Uhr." } ],
+        "items": [ { "type": "mc", "q": "Sie möchten für zu Hause ein Kilo Äpfel und Karotten kaufen. Wohin gehen Sie?", "options": ["Obst Lammert", "Saftbar Mango"], "answer": 0, "why": "Lammert sells „Obst und Gemüse“; the bar only has fruit salad, soups and juice." } ] },
+      { "texts": [
+          { "title": "Stadtbus Linie 6", "body": "Vom Bahnhof direkt zum Krankenhaus Nord.\nMontag bis Samstag alle 20 Minuten.\nAm Sonntag fährt kein Bus." },
+          { "title": "Taxi Heller", "body": "Wir fahren Sie zum Arzt, ins Krankenhaus oder zum Flughafen.\nTag und Nacht, auch an Sonntagen." } ],
+        "items": [ { "type": "mc", "q": "Ihre Freundin ist im Krankenhaus Nord. Sie möchten sie am Sonntag besuchen. Wie kommen Sie vom Bahnhof dorthin?", "options": ["Stadtbus Linie 6", "Taxi Heller"], "answer": 1, "why": "The taxi runs „auch an Sonntagen“, but „Am Sonntag fährt kein Bus“." } ] } ] },
+    { "blocks": [
+      { "texts": [ { "title": "An der Tür einer Arztpraxis", "body": "Liebe Patienten,\ndie Praxis ist vom 6. bis 20. Juli geschlossen.\nAb dem 21. Juli können Sie wieder kommen." } ],
+        "items": [ { "type": "rf", "q": "Am 23. Juli ist die Praxis offen.", "answer": true, "why": "The practice is open again „Ab dem 21. Juli“." } ] },
+      { "texts": [ { "title": "Im Wartezimmer", "body": "Bitte hier nicht telefonieren!\nSie müssen telefonieren? Dann gehen Sie bitte vor die Tür." } ],
+        "items": [ { "type": "rf", "q": "Im Wartezimmer darf man mit dem Handy telefonieren.", "answer": false, "why": "The sign says „Bitte hier nicht telefonieren!“; calls are only allowed outside." } ] },
+      { "texts": [ { "title": "In der Apotheke", "body": "Nur diese Woche:\nSonnencreme für Kinder, zwei Flaschen für 12 Euro!\n(Eine Flasche kostet 8 Euro.)" } ],
+        "items": [ { "type": "rf", "q": "Diese Woche sind zwei Flaschen Sonnencreme billiger als sonst.", "answer": true, "why": "Two cost 12 euros „Nur diese Woche“, although one bottle costs 8 euros." } ] },
+      { "texts": [ { "title": "Im Krankenhaus", "body": "Besuchszeit: täglich von 14 bis 19 Uhr.\nBitte bringen Sie keine Blumen mit ins Zimmer!" } ],
+        "items": [ { "type": "rf", "q": "Sie besuchen einen Freund. Sie können ihm Blumen ins Zimmer bringen.", "answer": false, "why": "Flowers are not allowed: „Bitte bringen Sie keine Blumen mit ins Zimmer“." } ] },
+      { "texts": [ { "title": "Am Aufzug", "body": "Der Aufzug ist heute kaputt.\nBitte nehmen Sie die Treppe.\nSie brauchen Hilfe? Klingeln Sie bitte beim Hausmeister im Erdgeschoss." } ],
+        "items": [ { "type": "rf", "q": "Heute kann man mit dem Aufzug nur ins Erdgeschoss fahren.", "answer": false, "why": "The lift does not work at all: „Der Aufzug ist heute kaputt“." } ] } ] } ] },
+  "hoeren": { "parts": [
+    { "blocks": [
+      { "audio": { "scene": "In der Arztpraxis", "lines": [
+          { "s": "Mann", "v": "m1", "t": "Guten Tag, ich brauche einen Termin bei Frau Doktor Wilms." },
+          { "s": "Arzthelferin", "v": "f1", "t": "Geht es am Dienstag um neun Uhr?" },
+          { "s": "Mann", "v": "m1", "t": "Nein, am Dienstag arbeite ich." },
+          { "s": "Arzthelferin", "v": "f1", "t": "Und am Donnerstag um halb elf?" },
+          { "s": "Mann", "v": "m1", "t": "Morgens ist es schwierig. Haben Sie auch am Nachmittag etwas frei?" },
+          { "s": "Arzthelferin", "v": "f1", "t": "Ja, am Freitag um drei Uhr." },
+          { "s": "Mann", "v": "m1", "t": "Sehr gut, den nehme ich." } ] },
+        "items": [ { "type": "mc", "q": "Wann geht der Mann zur Ärztin?", "options": ["Am Dienstag.", "Am Donnerstag.", "Am Freitag."], "answer": 2, "why": "He takes the afternoon appointment „am Freitag um drei Uhr“." } ] },
+      { "audio": { "scene": "In der Apotheke", "lines": [
+          { "s": "Kundin", "v": "f2", "t": "Guten Tag. Ich habe Husten. Haben Sie Tabletten für mich?" },
+          { "s": "Apotheker", "v": "m2", "t": "Tabletten helfen da nicht so gut. Nehmen Sie lieber diesen Saft. Er kostet acht Euro vierzig." },
+          { "s": "Kundin", "v": "f2", "t": "Ach nein, Saft mag ich nicht. Und was kostet der Tee hier?" },
+          { "s": "Apotheker", "v": "m2", "t": "Der Hustentee? Drei Euro neunzig." },
+          { "s": "Kundin", "v": "f2", "t": "Gut, den nehme ich." } ] },
+        "items": [ { "type": "mc", "q": "Was kauft die Frau?", "options": ["Tabletten.", "Tee.", "Saft."], "answer": 1, "why": "She refuses the juice and says about the „Hustentee“: „den nehme ich“." } ] },
+      { "audio": { "scene": "Im Treppenhaus", "lines": [
+          { "s": "Frau", "v": "f1", "t": "Entschuldigung, wo ist hier der Augenarzt? Im Erdgeschoss?" },
+          { "s": "Mann", "v": "m2", "t": "Nein, im Erdgeschoss ist nur die Apotheke." },
+          { "s": "Frau", "v": "f1", "t": "Ach so. Dann im ersten Stock?" },
+          { "s": "Mann", "v": "m2", "t": "Da ist der Zahnarzt. Zum Augenarzt müssen Sie in den dritten Stock. Der Aufzug ist dort links." },
+          { "s": "Frau", "v": "f1", "t": "Vielen Dank!" },
+          { "s": "Mann", "v": "m2", "t": "Bitte, gern." } ] },
+        "items": [ { "type": "mc", "q": "Wo ist der Augenarzt?", "options": ["Im Erdgeschoss.", "Im ersten Stock.", "Im dritten Stock."], "answer": 2, "why": "The man says „Zum Augenarzt müssen Sie in den dritten Stock“." } ] },
+      { "audio": { "scene": "Zu Hause", "lines": [
+          { "s": "Vater", "v": "m1", "t": "Guten Morgen, Nele! Du musst aufstehen, die Schule beginnt bald." },
+          { "s": "Nele", "v": "f2", "t": "Papa, ich kann nicht. Mein Ohr tut so weh." },
+          { "s": "Vater", "v": "m1", "t": "Oh je. Hast du auch Kopfschmerzen?" },
+          { "s": "Nele", "v": "f2", "t": "Nein, der Kopf ist in Ordnung." },
+          { "s": "Vater", "v": "m1", "t": "Und dein Bauch? Der war doch gestern nicht gut." },
+          { "s": "Nele", "v": "f2", "t": "Der ist heute wieder gut." } ] },
+        "items": [ { "type": "mc", "q": "Was tut Nele heute weh?", "options": ["Das Ohr.", "Der Kopf.", "Der Bauch."], "answer": 0, "why": "Nele says „Mein Ohr tut so weh“; head and stomach are fine today." } ] },
+      { "audio": { "scene": "Im Büro", "lines": [
+          { "s": "Frau Lorenz", "v": "f1", "t": "Herr Petkov, Sie müssen doch jetzt zum Arzt. Nehmen Sie den Bus?" },
+          { "s": "Herr Petkov", "v": "m1", "t": "Nein, der nächste Bus kommt erst in 30 Minuten." },
+          { "s": "Frau Lorenz", "v": "f1", "t": "Möchten Sie mein Fahrrad haben?" },
+          { "s": "Herr Petkov", "v": "m1", "t": "Das ist nett, aber mein Bein tut weh. Ich rufe ein Taxi." },
+          { "s": "Frau Lorenz", "v": "f1", "t": "Gut. Und alles Gute!" } ] },
+        "items": [ { "type": "mc", "q": "Wie kommt Herr Petkov zum Arzt?", "options": ["Mit dem Bus.", "Mit dem Taxi.", "Mit dem Fahrrad."], "answer": 1, "why": "He turns down bus and bicycle and says „Ich rufe ein Taxi“." } ] },
+      { "audio": { "scene": "Auf dem Markt", "lines": [
+          { "s": "Verkäufer", "v": "m2", "t": "Guten Tag, was möchten Sie?" },
+          { "s": "Kundin", "v": "f1", "t": "Was kosten die Erdbeeren?" },
+          { "s": "Verkäufer", "v": "m2", "t": "Eine Schale kostet drei Euro, zwei Schalen kosten fünf Euro." },
+          { "s": "Kundin", "v": "f1", "t": "Dann nehme ich zwei, bitte." },
+          { "s": "Verkäufer", "v": "m2", "t": "Gern. Möchten Sie auch Kirschen? Das Kilo kostet heute nur sechs Euro." },
+          { "s": "Kundin", "v": "f1", "t": "Nein, danke. Nur die Erdbeeren." } ] },
+        "items": [ { "type": "mc", "q": "Was bezahlt die Frau?", "options": ["5 Euro.", "3 Euro.", "6 Euro."], "answer": 0, "why": "She buys two bowls of strawberries: „zwei Schalen kosten fünf Euro“." } ] } ] },
+    { "blocks": [
+      { "audio": { "scene": "Durchsage im Krankenhaus", "lines": [ { "s": "Sprecherin", "v": "f1", "t": "Liebe Besucherinnen und Besucher, es ist jetzt 19 Uhr. Die Besuchszeit ist zu Ende. Bitte gehen Sie nun nach Hause. Morgen können Sie ab 14 Uhr wiederkommen. Wir wünschen Ihnen einen schönen Abend." } ] },
+        "items": [ { "type": "rf", "q": "Die Besucher sollen jetzt das Krankenhaus verlassen.", "answer": true, "why": "Visiting time is over: „Bitte gehen Sie nun nach Hause“." } ] },
+      { "audio": { "scene": "Durchsage am Bahnhof", "lines": [ { "s": "Sprecher", "v": "m1", "t": "Achtung am Gleis vier: Der Regionalzug nach Fulda, Abfahrt 11 Uhr 25, kommt heute zehn Minuten später. Der Zug fährt wie immer von Gleis vier. Wir bitten um Entschuldigung." } ] },
+        "items": [ { "type": "rf", "q": "Der Zug nach Fulda fährt heute von einem anderen Gleis.", "answer": false, "why": "Only the time changes; it leaves „wie immer von Gleis vier“." } ] },
+      { "audio": { "scene": "Durchsage im Supermarkt", "lines": [ { "s": "Sprecherin", "v": "f2", "t": "Liebe Kundinnen und Kunden, Sie sind krank und möchten schnell wieder gesund werden? Heute im Angebot: ein Kilo Zitronen für nur zwei Euro. Sie finden die Zitronen gleich am Eingang, nicht beim Gemüse. Wir wünschen Ihnen einen guten Einkauf!" } ] },
+        "items": [ { "type": "rf", "q": "Die Zitronen im Angebot sind beim Gemüse.", "answer": false, "why": "They are „gleich am Eingang, nicht beim Gemüse“." } ] },
+      { "audio": { "scene": "Durchsage im Schwimmbad", "lines": [ { "s": "Sprecher", "v": "m2", "t": "Achtung, liebe Gäste! Ein kleiner Junge sucht seine Mutter. Er heißt Emil, ist fünf Jahre alt und trägt eine gelbe Badehose. Emil wartet hier bei uns an der Kasse. Bitte kommen Sie zur Kasse und holen Sie ihn ab." } ] },
+        "items": [ { "type": "rf", "q": "Emils Mutter soll zur Kasse kommen.", "answer": true, "why": "Emil is looking for his mother: „Bitte kommen Sie zur Kasse und holen Sie ihn ab“." } ] } ] },
+    { "blocks": [
+      { "audio": { "scene": "Nachricht von einer Arztpraxis", "lines": [ { "s": "Frau Hagedorn", "v": "f1", "t": "Guten Tag, Herr Yilmaz, hier ist die Praxis Doktor Nowak, Hagedorn am Apparat. Sie haben morgen um acht Uhr einen Termin zur Blutabnahme. Bitte essen Sie vorher nichts! Wasser dürfen Sie trinken. Ihre Versicherungskarte haben wir schon. Auf Wiederhören." } ] },
+        "items": [ { "type": "mc", "q": "Was soll Herr Yilmaz machen?", "options": ["Kein Wasser trinken.", "Seine Karte mitbringen.", "Ohne Frühstück kommen."], "answer": 2, "why": "He must not eat before the appointment: „Bitte essen Sie vorher nichts“." } ] },
+      { "audio": { "scene": "Nachricht von einem Freund", "lines": [ { "s": "Jarek", "v": "m1", "t": "Hallo Greta, hier ist Jarek. Ich komme heute Abend, aber ein bisschen später. Um sechs muss ich noch zum Zahnarzt, und um sieben fährt mein Bus. Ich bin dann um halb acht bei dir. Fangt bitte ohne mich mit dem Essen an! Bis dann." } ] },
+        "items": [ { "type": "mc", "q": "Wann ist Jarek bei Greta?", "options": ["Um 19.30 Uhr.", "Um 19.00 Uhr.", "Um 18.00 Uhr."], "answer": 0, "why": "He says „Ich bin dann um halb acht bei dir“, which is 19.30." } ] },
+      { "audio": { "scene": "Nachricht von einer Apotheke", "lines": [ { "s": "Apotheker", "v": "m2", "t": "Guten Tag, Frau Castillo, hier ist die Brunnen-Apotheke. Ihr Medikament ist da. Sie können es heute bis 18 Uhr 30 abholen, aber bitte nicht zwischen 14 und 15 Uhr. Da machen wir Pause. Morgen, am Samstag, haben wir nur bis 13 Uhr geöffnet. Vielen Dank." } ] },
+        "items": [ { "type": "mc", "q": "Bis wann ist die Apotheke am Samstag offen?", "options": ["Bis 18.30 Uhr.", "Bis 13.00 Uhr.", "Bis 15.00 Uhr."], "answer": 1, "why": "On Saturday they are open „nur bis 13 Uhr“; 18.30 is for today." } ] },
+      { "audio": { "scene": "Nachricht von der Schwester", "lines": [ { "s": "Alma", "v": "f2", "t": "Hallo Jonte, hier ist Alma. Du liegst also im Krankenhaus! Ich besuche dich heute Nachmittag. Mama sagt, du hast genug Bücher. Und Obst bekommst du ja im Krankenhaus. Aber dein Handy ist bald leer, richtig? Ich nehme mein Ladekabel für dich mit. Bis später!" } ] },
+        "items": [ { "type": "mc", "q": "Was bringt Alma mit?", "options": ["Obst.", "Ein Ladekabel.", "Bücher."], "answer": 1, "why": "She says „Ich nehme mein Ladekabel für dich mit“; he already has books and fruit." } ] },
+      { "audio": { "scene": "Nachricht von einer Kollegin", "lines": [ { "s": "Frau Matthes", "v": "f1", "t": "Guten Morgen, Herr Quint, hier ist Matthes. Ich kann heute nicht ins Büro kommen. Nein, ich bin nicht krank, aber meine Tochter hat Fieber, und der Kindergarten nimmt sie heute nicht. Mein Mann ist auf einer Reise. Morgen komme ich wieder. Danke und auf Wiederhören." } ] },
+        "items": [ { "type": "mc", "q": "Warum kommt Frau Matthes nicht ins Büro?", "options": ["Ihre Tochter ist krank.", "Sie ist krank.", "Sie macht eine Reise."], "answer": 0, "why": "She stays at home because „meine Tochter hat Fieber“." } ] } ] } ] },
+  "schreiben": { "tasks": [
+    { "prompt": "Ihr Freund Tarek Haddad geht zum ersten Mal zu einer neuen Zahnärztin. In der Praxis bekommt er ein Formular. Helfen Sie ihm und schreiben Sie die fünf fehlenden Informationen in das Formular.",
+      "story": "Tarek Haddad kommt aus Syrien und wohnt mit seiner Frau in Kassel, in der Birkenstraße 27. Die Postleitzahl ist 34119. Tarek ist am 6. Mai 1991 geboren. Er arbeitet als Koch in einem Hotel, seine Frau ist Lehrerin. Tarek nimmt keine Medikamente, aber er hat eine Allergie: Er darf keine Nüsse essen. Am besten ruft die Praxis ihn auf dem Handy an, die Nummer ist 0171 39200 53.",
+      "fields": [
+        { "label": "Familienname", "value": "Haddad" },
+        { "label": "Vorname", "value": "Tarek" },
+        { "label": "Geburtsdatum", "answer": ["6. Mai 1991", "6.5.1991", "06.05.1991", "6. 5. 1991", "06.05.91", "6.5.91", "06. Mai 1991"] },
+        { "label": "Straße, Hausnummer", "answer": ["Birkenstraße 27", "Birkenstr. 27", "Birkenstrasse 27"] },
+        { "label": "Postleitzahl, Wohnort", "answer": ["34119 Kassel", "34119, Kassel"] },
+        { "label": "Telefon", "value": "0171 39200 53" },
+        { "label": "Beruf", "answer": ["Koch", "Koch in einem Hotel", "Koch im Hotel"] },
+        { "label": "Medikamente", "value": "keine" },
+        { "label": "Allergien", "answer": ["Nüsse", "Nuss", "Nüssen", "gegen Nüsse", "Nussallergie", "Nuss-Allergie"] } ] },
+    { "prompt": "Sie besuchen einen Deutschkurs. Heute sind Sie krank und können nicht zum Kurs kommen. Schreiben Sie an Ihre Lehrerin, Frau Vogt.",
+      "points": ["Warum schreiben Sie?", "Wann kommen Sie wieder?", "Fragen Sie nach den Hausaufgaben."],
+      "model": "Liebe Frau Vogt,\n\nich kann heute leider nicht zum Kurs kommen. Ich bin krank und habe Fieber. Am Donnerstag komme ich wieder. Welche Hausaufgaben haben wir? Bitte schreiben Sie mir.\n\nViele Grüße\nSamira Nazari" } ] },
+  "sprechen": { "tasks": [
+    { "prompt": "Stellen Sie sich vor. Sprechen Sie zu jeder Karte ein bis zwei Sätze. Danach: Buchstabieren Sie bitte Ihren Familiennamen. Wie ist Ihre Postleitzahl?",
+      "cards": ["Name?", "Alter?", "Land?", "Wohnort?", "Sprachen?", "Beruf?", "Hobby?"],
+      "phrases": ["Ich heiße …", "Ich bin … Jahre alt.", "Ich komme aus …", "Ich wohne in …", "Ich spreche … und ein bisschen …", "Ich bin … von Beruf.", "In meiner Freizeit … ich gern.", "Das schreibt man: …"],
+      "model": "Guten Tag. Ich heiße Leyla Aydin. Ich bin 34 Jahre alt und komme aus der Türkei. Jetzt wohne ich in Kassel. Ich spreche Türkisch, Englisch und ein bisschen Deutsch. Ich bin Krankenschwester von Beruf. In meiner Freizeit koche ich gern und gehe spazieren.\nMein Familienname ist Aydin: A – Y – D – I – N. Meine Postleitzahl ist drei – vier – eins – eins – neun." },
+    { "prompt": "Fragen Sie und antworten Sie. Stellen Sie zu jeder Karte eine Frage zum Thema und geben Sie auch eine Antwort.",
+      "themes": [
+        { "title": "Gesundheit", "points": ["Arzt", "Apotheke", "Schlafen", "Obst", "Sport", "Zahnschmerzen"] },
+        { "title": "Einkaufen", "points": ["Samstag", "Markt", "Brot", "Preis", "Internet", "Schuhe"] } ],
+      "phrases": ["Gehen Sie oft …?", "Wo ist …?", "Wann … Sie?", "Was machen Sie bei …?", "Ja, sehr gern.", "Nein, nicht so oft.", "Meistens …"],
+      "model": "A: Wo ist hier eine Apotheke? \n B: Am Marktplatz, neben der Bank. \n A: Wie lange schlafen Sie in der Nacht? \n B: Ich schlafe sieben Stunden. \n A: Essen Sie gern Obst? \n B: Ja, ich esse jeden Tag einen Apfel. \n A: Wo kaufen Sie Ihr Brot? \n B: In der Bäckerei in meiner Straße. \n A: Kaufen Sie Schuhe im Internet? \n B: Nein, ich gehe lieber ins Geschäft." },
+    { "prompt": "Formulieren Sie zu jeder Karte eine Bitte und reagieren Sie auf die Bitte.",
+      "cards": ["ein Glas Wasser", "das Fenster (es ist kalt)", "eine Tablette", "ein Stift (Formular schreiben)", "die Musik (zu laut)", "ein Taxi"],
+      "phrases": ["Können Sie mir bitte … geben?", "Machen Sie bitte … zu.", "Ich möchte bitte …", "Ja, natürlich.", "Hier, bitte.", "Tut mir leid, ich habe kein…"],
+      "model": "A: Können Sie mir bitte ein Glas Wasser geben? \n B: Ja, natürlich. Hier, bitte. \n A: Mir ist kalt. Machen Sie bitte das Fenster zu. \n B: Ja, gern. \n A: Haben Sie einen Stift für mich? \n B: Tut mir leid, ich habe keinen Stift. \n A: Können Sie mir bitte ein Taxi rufen? \n B: Ja, das mache ich sofort." } ] }
+});
