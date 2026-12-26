@@ -57,6 +57,13 @@ const MANIFEST = [
   "summary": "The office, job ads and the German course, plus the canteen, a flat, public transport and messages from colleagues"
  },
  {
+  "id": "a1-09",
+  "level": "A1",
+  "format": "A1",
+  "title": "Tiere, Handys und Wetter",
+  "summary": "Pets and the vet, phone repairs, the hairdresser, the weather, the zoo and a flea market"
+ },
+ {
   "id": "a2-01",
   "level": "A2",
   "format": "A2",
@@ -113,6 +120,13 @@ const MANIFEST = [
   "summary": "Evening school at 46, library floors, a hotel apprenticeship, course ads, a class reunion, training as a carpenter"
  },
  {
+  "id": "a2-09",
+  "level": "A2",
+  "format": "A2",
+  "title": "Tiere, Technik und Flohmarkt",
+  "summary": "A pupil who explains phones to older people, a museum, a dog from the shelter, flea market finds, a dog hairdresser"
+ },
+ {
   "id": "b1-01",
   "level": "B1",
   "format": "B1",
@@ -162,6 +176,13 @@ const MANIFEST = [
   "summary": "Night trains and study tips, an au-pair aged 64, courses and trips, holidays at home, a year of twelve trades"
  },
  {
+  "id": "b1-telc-03",
+  "level": "B1",
+  "format": "B1T",
+  "title": "Musik, Film und Bühne",
+  "summary": "Street musicians and a choir for bad singers, a theatre prompter, culture ads, a cancelled musical, live concerts, a film sound maker"
+ },
+ {
   "id": "b2-01",
   "level": "B2",
   "format": "B2",
@@ -209,5 +230,19 @@ const MANIFEST = [
   "format": "B2",
   "title": "Kultur und Zusammenleben",
   "summary": "Volunteering, the history of cinema, why people laugh, free entry to museums, festival conditions, friendship research, music in daily life, small talk"
+ },
+ {
+  "id": "b2-telc-01",
+  "level": "B2",
+  "format": "B2T",
+  "title": "Ungewöhnliche Wege",
+  "summary": "Student flats in an old prison, counting bats, the psychology of waiting, waste heat for a pool, a film sound artist, restaurants without tips"
+ },
+ {
+  "id": "b2-telc-02",
+  "level": "B2",
+  "format": "B2T",
+  "title": "Altes neu gedacht",
+  "summary": "A second-hand department store, a library's new role, sleep and shift work, a river set free, amateur theatre, choosing a trade over university"
  }
 ];

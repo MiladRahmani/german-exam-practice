@@ -7,7 +7,7 @@ const EXAMDAY = `<article class="prose wide"><h1>How the real exams run</h1>
 <tr><th scope="row">What you book</th><td>A1 and A2: one whole exam.<br>B1 and B2: four modules, taken together or one at a time.</td><td>A written exam and an oral exam, normally booked together.</td></tr>
 <tr><th scope="row">Where</th><td>Goethe-Instituts and partner exam centres</td><td>Licensed exam centres, often adult education centres and language schools</td></tr>
 <tr><th scope="row">Speaking exam</th><td>Usually after the written part when you take everything on one date</td><td>The same day or up to 7 days later</td></tr>
-<tr><th scope="row">To pass</th><td>A1: 60 of 100 points.<br>A2: 60 of 100, with at least 45 written and 15 speaking.<br>B1 and B2: 60 of 100 in each module.</td><td>B1: 60% in the written exam and 60% in the oral exam (135 of 225 and 45 of 75 points).</td></tr>
+<tr><th scope="row">To pass</th><td>A1: 60 of 100 points.<br>A2: 60 of 100, with at least 45 written and 15 speaking.<br>B1 and B2: 60 of 100 in each module.</td><td>B1 and B2: 60% in the written exam and 60% in the oral exam (135 of 225 and 45 of 75 points).</td></tr>
 <tr><th scope="row">If you fail one part</th><td>A1 and A2: repeat the whole exam.<br>B1 and B2: repeat only that module.</td><td>A1 and A2: repeat the whole exam.<br>B1 and B2: repeat only the written or only the oral exam, within 12 months.</td></tr>
 <tr><th scope="row">Certificate</th><td>On paper or as a PDF, depending on the centre. It can be checked online.</td><td>Issued by telc and handed out by your centre. It shows no expiry date.</td></tr>
 </tbody></table></div>
@@ -18,8 +18,8 @@ const EXAMDAY = `<article class="prose wide"><h1>How the real exams run</h1>
 <tr><th scope="row">Goethe A2</th><td>Lesen 30 min, Hören 30, Schreiben 30</td><td>None</td><td>15 min in a pair, no preparation</td></tr>
 <tr><th scope="row">Goethe B1</th><td>Lesen 65 min, Hören 40, Schreiben 60</td><td>At least 15 min between modules</td><td>15 min to prepare, then 15 min in a pair</td></tr>
 <tr><th scope="row">Goethe B2</th><td>Lesen 65 min, Hören 40, Schreiben 75</td><td>At least 15 min between modules</td><td>15 min to prepare, then 15 min in a pair</td></tr>
-<tr><th scope="row">telc A1</th><td>See telc’s own mock exam</td><td>None</td><td>Group of 4, no preparation</td></tr>
-<tr><th scope="row">telc A2</th><td>See telc’s own mock exam</td><td>None</td><td>In a pair, no preparation</td></tr>
+<tr><th scope="row">telc A1</th><td>Hören 20 min, Lesen 25, Schreiben 20 (the same exam as Goethe A1)</td><td>None</td><td>15 min in a group of 4, no preparation</td></tr>
+<tr><th scope="row">telc A2</th><td>Hören 20 min, then Lesen and Schreiben 50 together</td><td>None</td><td>15 min in a pair, no preparation</td></tr>
 <tr><th scope="row">telc B1</th><td>Lesen and Sprachbausteine 90 min together, Hören about 30, Schreiben 30</td><td>None</td><td>20 min to prepare, then 15 min in a pair</td></tr>
 <tr><th scope="row">telc B2</th><td>Lesen and Sprachbausteine 90 min together, Hören about 20, Schreiben 30</td><td>One</td><td>20 min to prepare, then 15 min in a pair</td></tr>
 </tbody></table></div>
@@ -56,5 +56,5 @@ const EXAMDAY = `<article class="prose wide"><h1>How the real exams run</h1>
 <p>Here you click your answers, so nothing has to be copied. The voices come from your device instead of a studio recording, there is no partner or examiner, and you mark your own writing and speaking. Choose Exam mode and do the sections one after another to get closest to the real day.</p>
 
 <h2>Sources</h2>
-<ul><li><a href="https://www.goethe.de/resources/files/pdf62/Pruefungsordnung.pdf">Goethe-Institut exam guidelines, September 2025 (PDF)</a></li><li><a href="https://www.telc.net/fileadmin/user_upload/pdfs/AGB_Pruefungsordnung/10000311_9994-P00-150011.pdf">telc rules and regulations, April 2025 (PDF)</a></li><li><a href="https://www.telc.net/en/language-examinations/language-examinations-support-faq/">telc questions and answers for test takers</a></li><li><a href="https://shop.telc.net/media/catalog/product/file/telc_deutsch_b1_zd_uebungstest_1.pdf">telc Deutsch B1 mock exam (PDF)</a></li></ul>
+<ul><li><a href="https://www.goethe.de/resources/files/pdf62/Pruefungsordnung.pdf">Goethe-Institut exam guidelines, September 2025 (PDF)</a></li><li><a href="https://www.telc.net/fileadmin/user_upload/pdfs/AGB_Pruefungsordnung/10000311_9994-P00-150011.pdf">telc rules and regulations, April 2025 (PDF)</a></li><li><a href="https://www.telc.net/en/language-examinations/language-examinations-support-faq/">telc questions and answers for test takers</a></li><li><a href="https://shop.telc.net/media/catalog/product/file/telc_deutsch_b1_zd_uebungstest_1.pdf">telc Deutsch B1 mock exam (PDF)</a></li><li><a href="https://www.telc.net/en/language-examinations/certificate-exams/german/">telc’s German exams, with a free mock exam on each page</a></li></ul>>
 <p><a class="btn main" href="#/">Choose a practice test</a></p></article>`;

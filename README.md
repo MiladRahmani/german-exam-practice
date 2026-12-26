@@ -18,7 +18,11 @@ Every text, question and script is original. Published exam papers are copyright
 
 Independent project. Not affiliated with or endorsed by the Goethe-Institut, ÖSD or telc. Results are estimates.
 
-Known simplifications: listening uses the browser's German voices instead of studio recordings, writing and speaking are self-marked, and the intermediate point bands for telc writing and speaking are approximations (the maximum points are the official ones).
+Known simplifications: listening uses the browser's German voices instead of studio recordings, and writing and speaking are self-marked. In telc B2 writing the real exam offers two tasks to choose from; here there is one.
+
+## Marking
+
+`js/marking.js` holds the band descriptions (paraphrased from the published examiner criteria), the listening tips and the measurements taken from a recording. Points, the "0 for the whole part" rule and rounding follow the providers' documents. `js/official.js` lists the providers' own free papers by level.
 
 ## Tests
 

@@ -19,7 +19,7 @@ const BLUEPRINT = {
         { type: 'text', words: [30, 30], points: 3, instr: 'Schreiben Sie zu jedem Punkt ein bis zwei Sätze (circa 30 Wörter).',
           rubric: [['Punkt 1', S(3, 1.5, 0)], ['Punkt 2', S(3, 1.5, 0)], ['Punkt 3', S(3, 1.5, 0)], ['Kommunikative Gestaltung (Anrede, Gruß)', S(1, 0.5, 0)]] }] },
       sprechen: { minutes: 15, prep: 0, factor: 1.6667, tasks: [
-        { type: 'speak', seconds: 60, instr: 'Teil 1: Sich vorstellen.', rubric: [['Sich vorstellen', S(3, 1.5, 0)]] },
+        { type: 'speak', solo: true, seconds: 60, instr: 'Teil 1: Sich vorstellen.', rubric: [['Sich vorstellen', S(3, 1.5, 0)]] },
         { type: 'speak', seconds: 120, instr: 'Teil 2: Um Informationen bitten und Informationen geben. Fragen Sie und antworten Sie zu jeder Karte.', rubric: [['Fragen stellen', S(3, 1.5, 0)], ['Antworten geben', S(3, 1.5, 0)]] },
         { type: 'speak', seconds: 120, instr: 'Teil 3: Bitten formulieren und darauf reagieren.', rubric: [['Bitten formulieren', S(3, 1.5, 0)], ['Reagieren', S(3, 1.5, 0)]] }] },
     },
@@ -43,7 +43,7 @@ const BLUEPRINT = {
         { type: 'text', words: [30, 40], points: 3, instr: 'Schreiben Sie 30–40 Wörter. Schreiben Sie zu allen drei Punkten.', rubric: [['Aufgabenerfüllung', S(5, 3.5, 2, 0.5, 0)], ['Sprache', S(5, 3.5, 2, 0.5, 0)]] }] },
       sprechen: { minutes: 15, prep: 0, factor: 1, tasks: [
         { type: 'speak', seconds: 120, instr: 'Teil 1: Fragen zur Person stellen und beantworten.', rubric: [['Aufgabenerfüllung', S(2, 1.5, 1, 0.5, 0)], ['Sprache', S(2, 1.5, 1, 0.5, 0)]] },
-        { type: 'speak', seconds: 180, instr: 'Teil 2: Von sich erzählen.', rubric: [['Aufgabenerfüllung', S(4, 3, 2, 1, 0)], ['Sprache', S(4, 3, 2, 1, 0)]] },
+        { type: 'speak', solo: true, seconds: 180, instr: 'Teil 2: Von sich erzählen.', rubric: [['Aufgabenerfüllung', S(4, 3, 2, 1, 0)], ['Sprache', S(4, 3, 2, 1, 0)]] },
         { type: 'speak', seconds: 300, instr: 'Teil 3: Gemeinsam etwas planen.', rubric: [['Aufgabenerfüllung', S(4, 3, 2, 1, 0)], ['Sprache', S(4, 3, 2, 1, 0)], ['Aussprache (Teil 1–3)', S(5, 3.5, 2, 0.5, 0)]] }] },
     },
   },
@@ -68,7 +68,7 @@ const BLUEPRINT = {
         { type: 'text', words: [40, 40], points: 0, min: 15, instr: 'Schreiben Sie eine E-Mail (circa 40 Wörter). Vergessen Sie nicht die Anrede und den Gruß am Schluss.', rubric: [['Erfüllung', S(4, 3, 2, 1, 0)], ['Kohärenz', S(4, 3, 2, 1, 0)], ['Wortschatz', S(6, 4.5, 3, 1.5, 0)], ['Strukturen', S(6, 4.5, 3, 1.5, 0)]] }] },
       sprechen: { minutes: 15, prep: 15, factor: 1, tasks: [
         { type: 'speak', seconds: 180, instr: 'Teil 1: Gemeinsam etwas planen (circa drei Minuten).', rubric: [['Erfüllung', S(8, 6, 4, 2, 0)], ['Interaktion', S(4, 3, 2, 1, 0)], ['Wortschatz, Register', S(8, 6, 4, 2, 0)], ['Strukturen', S(8, 6, 4, 2, 0)]] },
-        { type: 'speak', themes: 2, themePoints: 5, seconds: 180, instr: 'Teil 2: Ein Thema präsentieren (circa drei Minuten). Wählen Sie Thema 1 oder Thema 2.', rubric: [['Erfüllung', S(12, 9, 6, 3, 0)], ['Kohärenz', S(4, 3, 2, 1, 0)], ['Wortschatz, Register', S(12, 9, 6, 3, 0)], ['Strukturen', S(12, 9, 6, 3, 0)]] },
+        { type: 'speak', solo: true, themes: 2, themePoints: 5, seconds: 180, instr: 'Teil 2: Ein Thema präsentieren (circa drei Minuten). Wählen Sie Thema 1 oder Thema 2.', rubric: [['Erfüllung', S(12, 9, 6, 3, 0)], ['Kohärenz', S(4, 3, 2, 1, 0)], ['Wortschatz, Register', S(12, 9, 6, 3, 0)], ['Strukturen', S(12, 9, 6, 3, 0)]] },
         { type: 'speak', seconds: 120, instr: 'Teil 3: Über ein Thema sprechen. Reagieren Sie auf Rückmeldungen und Fragen.', rubric: [['Erfüllung', S(16, 12, 8, 4, 0)], ['Aussprache (Teil 1–3)', S(16, 12, 8, 4, 0)]] }] },
     },
   },
@@ -91,7 +91,7 @@ const BLUEPRINT = {
         { type: 'text', words: [150, 150], points: 4, min: 50, instr: 'Schreiben Sie einen Forumsbeitrag (circa 150 Wörter). Denken Sie an eine Einleitung und einen Schluss.', rubric: [['Erfüllung', S(14, 10.5, 7, 3.5, 0)], ['Kohärenz', S(14, 10.5, 7, 3.5, 0)], ['Wortschatz', S(16, 12, 8, 4, 0)], ['Strukturen', S(16, 12, 8, 4, 0)]] },
         { type: 'text', words: [100, 100], points: 4, min: 25, instr: 'Schreiben Sie eine Nachricht (circa 100 Wörter). Überlegen Sie sich eine passende Reihenfolge für die Inhaltspunkte. Vergessen Sie nicht Anrede und Gruß.', rubric: [['Erfüllung', S(10, 7.5, 5, 2.5, 0)], ['Kohärenz', S(10, 7.5, 5, 2.5, 0)], ['Wortschatz', S(10, 7.5, 5, 2.5, 0)], ['Strukturen', S(10, 7.5, 5, 2.5, 0)]] }] },
       sprechen: { minutes: 15, prep: 15, factor: 1, tasks: [
-        { type: 'speak', themes: 2, themePoints: 3, seconds: 240, instr: 'Teil 1: Vortrag halten (circa 4 Minuten). Wählen Sie Thema 1 oder Thema 2. Strukturieren Sie Ihren Vortrag mit Einleitung, Hauptteil und Schluss.', rubric: [['Erfüllung', S(8, 6, 4, 2, 0)], ['Kohärenz', S(8, 6, 4, 2, 0)], ['Wortschatz', S(8, 6, 4, 2, 0)], ['Strukturen', S(8, 6, 4, 2, 0)], ['Fragen/Antworten', S(12, 9, 6, 3, 0)]] },
+        { type: 'speak', solo: true, themes: 2, themePoints: 3, seconds: 240, instr: 'Teil 1: Vortrag halten (circa 4 Minuten). Wählen Sie Thema 1 oder Thema 2. Strukturieren Sie Ihren Vortrag mit Einleitung, Hauptteil und Schluss.', rubric: [['Erfüllung', S(8, 6, 4, 2, 0)], ['Kohärenz', S(8, 6, 4, 2, 0)], ['Wortschatz', S(8, 6, 4, 2, 0)], ['Strukturen', S(8, 6, 4, 2, 0)], ['Fragen/Antworten', S(12, 9, 6, 3, 0)]] },
         { type: 'speak', seconds: 300, instr: 'Teil 2: Diskussion führen (circa 5 Minuten). Tauschen Sie Standpunkt und Argumente aus und fassen Sie am Ende zusammen: Sind Sie dafür oder dagegen?', rubric: [['Erfüllung', S(10, 7.5, 5, 2.5, 0)], ['Interaktion', S(10, 7.5, 5, 2.5, 0)], ['Wortschatz', S(10, 7.5, 5, 2.5, 0)], ['Strukturen', S(10, 7.5, 5, 2.5, 0)], ['Aussprache (Teil 1–2)', S(16, 12, 8, 4, 0)]] }] },
     },
   },
@@ -112,9 +112,31 @@ const BLUEPRINT = {
       schreiben: { minutes: 30, factor: 1, max: 45, tasks: [
         { type: 'text', words: [100, 120], points: 4, quote: true, instr: 'Antworten Sie auf die E-Mail. Schreiben Sie etwas zu allen vier Punkten. Überlegen Sie sich eine passende Reihenfolge, eine Einleitung und einen Schluss.', rubric: [['Inhalt', S(15, 9, 3, 0)], ['Kommunikative Gestaltung', S(15, 9, 3, 0)], ['Formale Richtigkeit', S(15, 9, 3, 0)]] }] },
       sprechen: { minutes: 15, prep: 20, factor: 1, max: 75, tasks: [
-        { type: 'speak', seconds: 180, instr: 'Teil 1: Kontaktaufnahme (circa 3 Minuten).', rubric: [['Kontaktaufnahme', S(15, 11, 7, 0)]] },
-        { type: 'speak', seconds: 360, instr: 'Teil 2: Gespräch über ein Thema (circa 6 Minuten).', rubric: [['Gespräch über ein Thema', S(30, 22, 14, 0)]] },
-        { type: 'speak', seconds: 360, instr: 'Teil 3: Gemeinsam eine Aufgabe lösen (circa 6 Minuten).', rubric: [['Gemeinsam eine Aufgabe lösen', S(30, 22, 14, 0)]] }] },
+        { type: 'speak', seconds: 180, instr: 'Teil 1: Kontaktaufnahme (circa 3 Minuten).', rubric: [['Ausdrucksfähigkeit', S(4, 3, 1, 0)], ['Aufgabenbewältigung', S(4, 3, 1, 0)], ['Formale Richtigkeit', S(4, 3, 1, 0)], ['Aussprache und Intonation', S(3, 2, 1, 0)]] },
+        { type: 'speak', seconds: 360, instr: 'Teil 2: Gespräch über ein Thema (circa 6 Minuten).', rubric: [['Ausdrucksfähigkeit', S(8, 6, 2, 0)], ['Aufgabenbewältigung', S(8, 6, 2, 0)], ['Formale Richtigkeit', S(8, 6, 2, 0)], ['Aussprache und Intonation', S(6, 4, 2, 0)]] },
+        { type: 'speak', seconds: 360, instr: 'Teil 3: Gemeinsam eine Aufgabe lösen (circa 6 Minuten).', rubric: [['Ausdrucksfähigkeit', S(8, 6, 2, 0)], ['Aufgabenbewältigung', S(8, 6, 2, 0)], ['Formale Richtigkeit', S(8, 6, 2, 0)], ['Aussprache und Intonation', S(6, 4, 2, 0)]] }] },
+    },
+  },
+  B2T: {
+    name: 'telc-style B2', family: 'telc', total: 300,
+    pass: 'telc', passText: '60% written (135 of 225) and 60% oral (45 of 75)',
+    sections: {
+      lesen: { minutes: 90, factor: 1, max: 105, label: 'Leseverstehen und Sprachbausteine', parts: [
+        { kind: 'match', n: 5, options: 10, pts: 5, words: 650, instr: 'Leseverstehen, Teil 1: Lesen Sie die Überschriften a–j und die Texte. Welche Überschrift passt am besten zu welchem Text? Sie können jede Überschrift nur einmal benutzen.' },
+        { kind: 'mc', n: 5, opts: 3, pts: 5, blocks: 1, words: 450, instr: 'Leseverstehen, Teil 2: Lesen Sie den Text und die Aufgaben. Welche Lösung (a, b oder c) ist jeweils richtig?' },
+        { kind: 'match', n: 10, options: 12, none: 'x', noneCount: [1, 3], pts: 2.5, words: 450, instr: 'Leseverstehen, Teil 3: Finden Sie für jede Situation den passenden Info-Text. Sie können jeden Text nur einmal benutzen. Wenn Sie zu einer Situation keinen Text finden, wählen Sie X.' },
+        { kind: 'mc', n: 10, opts: 3, pts: 1.5, gaps: true, blocks: 1, words: 150, instr: 'Sprachbausteine, Teil 1: Lesen Sie den Text und schließen Sie die Lücken. Welche Lösung (a, b oder c) ist jeweils richtig?' },
+        { kind: 'match', n: 10, options: 15, pts: 1.5, gaps: true, words: 170, instr: 'Sprachbausteine, Teil 2: Lesen Sie den Text und schließen Sie die Lücken. Benutzen Sie die Wörter a–o. Jedes Wort passt nur einmal.' }] },
+      hoeren: { minutes: 20, factor: 1, max: 75, parts: [
+        { kind: 'rf', n: 5, pts: 5, blocks: 5, plays: 1, readSeconds: 30, instr: 'Teil 1: Sie hören die Nachrichten. Sie hören die Meldungen nur einmal. Entscheiden Sie: Richtig oder Falsch?' },
+        { kind: 'rf', n: 10, pts: 2.5, blocks: 1, plays: 1, readSeconds: 60, instr: 'Teil 2: Sie hören ein Interview im Radio. Sie hören das Interview nur einmal. Entscheiden Sie: Richtig oder Falsch?' },
+        { kind: 'rf', n: 5, pts: 5, blocks: 5, plays: 1, readSeconds: 30, instr: 'Teil 3: Sie hören fünf kurze Texte. Sie hören diese Texte nur einmal. Entscheiden Sie: Richtig oder Falsch?' }] },
+      schreiben: { minutes: 30, factor: 1, max: 45, tasks: [
+        { type: 'text', words: [150, 170], points: 4, need: 3, quote: true, instr: 'Schreiben Sie eine E-Mail mit mindestens 150 Wörtern. Behandeln Sie drei der vier Punkte, oder zwei davon und einen eigenen Aspekt. Denken Sie an Betreff, Anrede, Einleitung und Schluss.', rubric: [['Aufgabenbewältigung', S(15, 9, 3, 0)], ['Kommunikative Gestaltung', S(15, 9, 3, 0)], ['Formale Richtigkeit', S(15, 9, 3, 0)]] }] },
+      sprechen: { minutes: 15, prep: 20, factor: 1, max: 75, tasks: [
+        { type: 'speak', solo: true, themes: 2, themePoints: 4, seconds: 90, instr: 'Teil 1: Über Erfahrungen sprechen (circa 1,5 Minuten). Wählen Sie Thema 1 oder Thema 2. Beantworten Sie danach die Fragen Ihrer Partnerin oder Ihres Partners.', rubric: [['Ausdrucksfähigkeit', S(7, 5, 3, 0)], ['Aufgabenbewältigung', S(7, 5, 3, 0)], ['Formale Richtigkeit', S(7, 5, 3, 0)], ['Aussprache und Intonation', S(4, 2, 1, 0)]] },
+        { type: 'speak', quote: true, seconds: 300, instr: 'Teil 2: Diskussion (circa 5 Minuten). Sprechen Sie über den Text, begründen Sie Ihre Meinung und suchen Sie nach Lösungen.', rubric: [['Ausdrucksfähigkeit', S(7, 5, 3, 0)], ['Aufgabenbewältigung', S(7, 5, 3, 0)], ['Formale Richtigkeit', S(7, 5, 3, 0)], ['Aussprache und Intonation', S(4, 2, 1, 0)]] },
+        { type: 'speak', seconds: 300, instr: 'Teil 3: Gemeinsam etwas planen (circa 5 Minuten).', rubric: [['Ausdrucksfähigkeit', S(7, 5, 3, 0)], ['Aufgabenbewältigung', S(7, 5, 3, 0)], ['Formale Richtigkeit', S(7, 5, 3, 0)], ['Aussprache und Intonation', S(4, 2, 1, 0)]] }] },
     },
   },
 };
